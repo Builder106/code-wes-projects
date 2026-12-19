@@ -16,7 +16,7 @@
     "scrape-clubs": "node scripts/scrape-clubs.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.0",
     "serve": "^14.2.8"
   }
 }
